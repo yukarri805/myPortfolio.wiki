@@ -1,3 +1,9 @@
+### Git操作
+
+Git初心者もしくは操作に自信がない人は以下で慣れてください。
+
+http://k.swd.cc/learnGitBranching-ja/
+
 ### Git初期設定
 
 ~~~
