@@ -15,7 +15,7 @@ $ git branch
   * dev
     master
 
-リモートのdevブランチをローカルにプルする
+リモートのdevブランチをローカルのdevブランチにプルする
 $ git pull origin dev
 ~~~
 
