@@ -66,10 +66,9 @@ devから派生。開発作業用のブランチ。「xxx」は作業者の名�
   派生元ブランチの正当性確認は、第三者(reviewer)が確認を行うこと。
   ~~~
   1.「Pull requests」タブ > 「New pull request」を押下。
-  2.以下のように設定し「Create pull request」を押下。
-  　 base fork : ${PJ}
+  2.以下のように設定。
   　 base : dev
-  　 head fork : ${PJ}
      compare : dev#xxx
-  3.作業内容をコメントに記載する。
+  3.差分を確認し「Create pull request」を押下。
+  4.作業内容をコメントに記載する。
   ~~~
