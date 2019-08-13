@@ -41,3 +41,35 @@ devから派生。開発作業用のブランチ。「xxx」は作業者の名�
 　　レビュー担当者がレビューが完了した旨のコメントに記載しプルリクエストの内容をマージする。レビュー担当者がマージが完了した開発作業用ブランチを削除する。
 
 
+## ブランチ作成/プルリクエストまでの手順
+
+- 開発向けブランチを派生させる場合、派生元ブランチを最新化すること。
+  ~~~
+  $ git checkout dev
+  $ git branch 
+    * dev
+      master
+  $ git pull origin dev
+  ~~~
+- 派生元ブランチからの開発差分を明確化するため、ブランチ作成時に空コミットを行う。
+  ~~~
+  $ git checkout -b dev#xxx
+  $ git commit --allow-empty -m "make pull request"
+  ~~~
+- 開発作業完了後、以下の手順でローカルブランチを更新する。pull request にてファイル差分の確認を行うこと。以下の手順を行うこと。
+  ~~~
+  $ git add .
+  $ git commit -m "XXXXの実装"
+  $ git push origin dev#xxx
+  ~~~
+- リモートレポジトリのブラウザ上からpull request をdevに発行する。
+  派生元ブランチの正当性確認は、第三者(reviewer)が確認を行うこと。
+  ~~~
+  1.「Pull requests」タブ > 「New pull request」を押下。
+  2.以下のように設定し「Create pull request」を押下。
+  　 base fork : ${PJ}
+  　 base : dev
+  　 head fork : ${PJ}
+     compare : dev#xxx
+  3.作業内容をコメントに記載する。
+  ~~~
