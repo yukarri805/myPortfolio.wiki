@@ -6,6 +6,17 @@ $ git init .
 $ git config --global user.name "${Gitに登録しているユーザ名}"
 $ git config --global user.email "${Gitに登録しているメールアドレス}"
 $ git clone https://github.com/yukarri805/myPortfolio.git
+$ cd myPortfolio
+
+devブランチを作成してチェックアウトする
+$ git branch dev
+$ git checkout dev
+$ git branch 
+  * dev
+    master
+
+リモートのdevブランチをローカルにプルする
+$ git pull origin dev
 ~~~
 
 ### Gitプロンプト設定
